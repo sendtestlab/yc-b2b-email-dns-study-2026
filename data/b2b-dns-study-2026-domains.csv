@@ -1,0 +1,1372 @@
+domain,company,team_size_bucket,mx_provider,primary_mx,spf_status,spf_policy,spf_lookups,dmarc_policy,bimi_present
+gusto.com,Gusto,251+,Google Workspace,aspmx.l.google.com,present,-all,6,reject,true
+amplitude.com,Amplitude,251+,Google Workspace,aspmx.l.google.com,present,-all,4,quarantine,true
+hackerrank.com,HackerRank,251+,Google Workspace,smtp.google.com,present,~all,9,quarantine,false
+pagerduty.com,PagerDuty,251+,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+mixpanel.com,Mixpanel,251+,Google Workspace,aspmx.l.google.com,present,-all,3,reject,false
+dropbox.com,Dropbox,251+,Proofpoint,mxa-001ed902.gslb.pphosted.com,present,~all,6,reject,true
+submittable.com,Submittable,251+,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+zapier.com,Zapier,251+,Google Workspace,aspmx.l.google.com,present,-all,5,reject,true
+benchling.com,Benchling,251+,Google Workspace,aspmx.l.google.com,present,~all,1,reject,true
+plivo.com,Plivo,251+,Google Workspace,aspmx.l.google.com,present,-all,6,reject,true
+fivetran.com,Fivetran,251+,Google Workspace,aspmx.l.google.com,present,-all,6,reject,false
+webflow.com,Webflow,251+,Google Workspace,aspmx.l.google.com,present,?all,5,reject,false
+flexport.com,Flexport,251+,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+algolia.com,Algolia,251+,Google Workspace,alt1.aspmx.l.google.com,present,~all,6,reject,true
+checkr.com,Checkr,251+,Proofpoint,mxa-00450a01.gslb.pphosted.com,present,~all,1,reject,true
+front.com,Front,251+,Google Workspace,aspmx.l.google.com,present,~all,2,reject,true
+getmagic.com,Magic,251+,Google Workspace,aspmx.l.google.com,present,~all,5,reject,false
+grubmarket.com,GrubMarket,251+,Google Workspace,aspmx.l.google.com,present,-all,1,missing,false
+gitlab.com,GitLab,251+,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+goteleport.com,Teleport,251+,Google Workspace,aspmx.l.google.com,present,-all,3,reject,true
+ironcladapp.com,Ironclad,251+,Proofpoint,mx1-us1.ppe-hosted.com,present,-all,6,reject,false
+go1.com,Go1,251+,Microsoft 365,go1-com.mail.protection.outlook.com,present,-all,9,quarantine,false
+instawork.com,Instawork,251+,Google Workspace,aspmx.l.google.com,present,~all,5,reject,false
+humaninterest.com,Human Interest,251+,Google Workspace,aspmx.l.google.com,present,-all,7,reject,false
+lattice.com,Lattice,251+,Google Workspace,aspmx.l.google.com,present,~all,1,reject,true
+deepgram.com,Deepgram,251+,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+superside.com,Superside,251+,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+podium.com,Podium,251+,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+apollo.io,Apollo.io,251+,Google Workspace,aspmx.l.google.com,present,~all,1,reject,true
+sendbird.com,Sendbird,251+,Google Workspace,aspmx.l.google.com,present,~all,7,quarantine,false
+meesho.com,Meesho,251+,Google Workspace,aspmx.l.google.com,present,~all,10,reject,false
+scale.com,Scale AI,251+,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+people.ai,People.ai,251+,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+bird.com,Bird,251+,Google Workspace,aspmx.l.google.com,present,-all,3,quarantine,true
+rippling.com,Rippling,251+,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+faire.com,Faire,251+,Google Workspace,aspmx.l.google.com,present,~all,4,reject,false
+retool.com,Retool,251+,Google Workspace,aspmx.l.google.com,present,~all,5,reject,true
+flocksafety.com,Flock Safety,251+,Google Workspace,aspmx.l.google.com,present,~all,7,quarantine,true
+simetrik.com,Simetrik,251+,Google Workspace,aspmx.l.google.com,present,~all,5,none,false
+vanta.com,Vanta,251+,Google Workspace,aspmx.l.google.com,present,~all,1,reject,true
+captivateiq.com,CaptivateIQ,251+,Cloudflare Area 1,mailstream-central.mxrecord.mx,present,-all,7,reject,false
+helloverify.ae,Helloverify,251+,Microsoft 365,helloverify-ae.mail.protection.outlook.com,present,-all,1,reject,false
+veriff.com,Veriff,251+,Google Workspace,aspmx.l.google.com,present,-all,4,reject,true
+skydropx.com,SkydropX,251+,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+leena.ai,Leena AI,251+,Google Workspace,aspmx.l.google.com,present,-all,4,quarantine,false
+nabis.com,Nabis,251+,Google Workspace,aspmx.l.google.com,present,~all,4,none,false
+deel.com,Deel,251+,Google Workspace,aspmx.l.google.com,present,~all,8,reject,false
+nowports.com,Nowports,251+,Google Workspace,aspmx.l.google.com,present,?all,3,none,false
+shipper.id,Shipper,251+,Google Workspace,aspmx.l.google.com,present,~all,4,reject,false
+odeko.com,Odeko,251+,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+trmlabs.com,TRM Labs,251+,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+hightouch.com,Hightouch,251+,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,true
+99minutos.com,99minutos,251+,Google Workspace,smtp.google.com,present,~all,2,reject,true
+ziphq.com,Zip,251+,Google Workspace,aspmx.l.google.com,present,~all,8,quarantine,true
+shipblu.com,ShipBlu,251+,Other / Custom SMTP,mx.zoho.com,present,~all,4,quarantine,false
+humand.co,Humand,251+,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+tennr.com,Tennr,251+,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+legora.com,Legora,251+,Google Workspace,smtp.google.com,present,-all,4,reject,false
+hireart.com,HireArt,51-250,Google Workspace,aspmx.l.google.com,present,~all,5,none,false
+rescale.com,Rescale,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,reject,false
+apollographql.com,Apollo,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+onesignal.com,OneSignal,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,reject,true
+vidyard.com,Vidyard,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,reject,true
+singlestore.com,SingleStore,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,reject,true
+talkable.com,Talkable,51-250,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+close.com,Close,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,true
+presto.com,Presto,51-250,Google Workspace,aspmx.l.google.com,present,~all,6,none,false
+docker.com,Docker,51-250,Google Workspace,aspmx.l.google.com,present,-all,5,quarantine,false
+indinero.com,inDinero,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,none,false
+polleverywhere.com,Poll Everywhere,51-250,Google Workspace,aspmx.l.google.com,present,~all,6,none,false
+mattermost.com,Mattermost,51-250,Google Workspace,smtp.google.com,present,-all,7,reject,false
+padlet.com,Padlet,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,reject,true
+influxdata.com,InfluxData,51-250,Google Workspace,aspmx.l.google.com,present,-all,6,none,false
+strikingly.com,Strikingly,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+goradar.com,RADAR,51-250,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+easypost.com,EasyPost,51-250,Google Workspace,aspmx.l.google.com,present,~all,5,reject,false
+cratejoy.com,Cratejoy,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,none,false
+lob.com,Lob,51-250,Google Workspace,smtp.google.com,present,~all,6,none,false
+ambition.com,Ambition,51-250,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+povio.com,Povio,51-250,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+protocol.ai,Protocol Labs,51-250,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+permutive.com,Permutive,51-250,Google Workspace,aspmx.l.google.com,present,~all,6,none,false
+usergems.com,UserGems,51-250,Google Workspace,aspmx.l.google.com,present,-all,6,reject,false
+hive.co,Hive,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+mezmo.com,Mezmo,51-250,Google Workspace,aspmx.l.google.com,present,none,1,reject,false
+platzi.com,Platzi,51-250,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,true
+readme.com,ReadMe,51-250,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+mashgin.com,Mashgin,51-250,Google Workspace,aspmx.l.google.com,present,-all,4,reject,false
+tesorio.com,Tesorio,51-250,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,false
+zeplin.io,Zeplin,51-250,Google Workspace,aspmx.l.google.com,present,-all,4,quarantine,false
+fountain.com,Fountain,51-250,Google Workspace,aspmx.l.google.com,present,-all,6,quarantine,false
+bitmovin.com,Bitmovin,51-250,Google Workspace,smtp.google.com,present,-all,5,reject,false
+mux.com,Mux,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+chatfuel.com,Chatfuel,51-250,Google Workspace,aspmx.l.google.com,present,-all,3,quarantine,false
+getaccept.com,GetAccept,51-250,Google Workspace,aspmx.l.google.com,present,-all,7,quarantine,false
+bymason.com,Mason,51-250,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+daily.co,Daily,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,none,false
+focal.systems,Focal Systems,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+luciq.ai,Luciq (formerly Instabug),51-250,Google Workspace,smtp.google.com,present,~all,4,quarantine,false
+salt.security,Salt Security,51-250,Google Workspace,aspmx.l.google.com,present,-all,4,quarantine,false
+vetcove.com,Vetcove,51-250,Google Workspace,aspmx.l.google.com,present,-all,5,reject,false
+roserocket.com,Rose Rocket,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+instrumentl.com,Instrumentl,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,true
+hioperator.com,HiOperator,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+expo.dev,Expo,51-250,Google Workspace,aspmx.l.google.com,present,-all,5,quarantine,false
+ambient.ai,Ambient.ai,51-250,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+snappr.com,Snappr,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+veryfi.com,"Veryfi, Inc.",51-250,Google Workspace,aspmx.l.google.com,present,-all,4,quarantine,true
+bulkmro.com,Bulk MRO Industrial Supply,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+bitrise.io,Bitrise,51-250,Google Workspace,aspmx.l.google.com,present,~all,8,none,false
+nanonets.com,NanoNets,51-250,Google Workspace,aspmx.l.google.com,present,~all,6,none,false
+ridecell.com,Ridecell,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+standard.ai,Standard AI,51-250,Google Workspace,smtp.google.com,present,~all,2,none,false
+onelocal.com,OneLocal,51-250,Google Workspace,aspmx.l.google.com,present,~all,5,none,false
+assemblyai.com,AssemblyAI,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,true
+quantstamp.com,Quantstamp,51-250,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+getshogun.com,Shogun,51-250,Google Workspace,aspmx.l.google.com,present,-all,6,quarantine,false
+jasper.ai,Jasper.ai,51-250,Google Workspace,aspmx.l.google.com,present,-all,7,reject,false
+fondo.com,Fondo,51-250,Google Workspace,smtp.google.com,present,~all,1,none,false
+nuvocargo.com,Nuvocargo,51-250,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,false
+biorender.com,BioRender,51-250,Google Workspace,aspmx.l.google.com,present,-all,4,quarantine,true
+observe.ai,Observe.AI,51-250,Google Workspace,aspmx.l.google.com,present,~all,6,quarantine,false
+anjuna.io,Anjuna,51-250,Google Workspace,aspmx.l.google.com,present,-all,5,quarantine,false
+runahr.com,Runa,51-250,Google Workspace,aspmx.l.google.com,present,~all,5,none,false
+replit.com,Replit,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+within.ai,Within,51-250,Google Workspace,smtp.google.com,present,~all,2,reject,false
+moderntreasury.com,Modern Treasury,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,reject,true
+revenuecat.com,RevenueCat,51-250,Google Workspace,aspmx.l.google.com,present,~all,5,reject,true
+quo.com,Quo (fka OpenPhone),51-250,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+easol.com,Easol,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,reject,false
+canarytechnologies.com,Canary Technologies,51-250,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+tenderd.com,TENDERD,51-250,Google Workspace,aspmx.l.google.com,present,-all,4,quarantine,false
+postscript.io,Postscript,51-250,Google Workspace,aspmx.l.google.com,present,~all,5,reject,false
+middesk.com,Middesk,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+golinks.io,GoLinks,51-250,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+ashbyhq.com,Ashby,51-250,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+superb-ai.com,Superb AI,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,true
+truora.com,Truora,51-250,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+prolific.com,Prolific,51-250,Google Workspace,smtp.google.com,present,-all,6,reject,false
+colabsoftware.com,CoLab,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+vahan.ai,Vahan,51-250,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+edenfarm.id,Eden Farm,51-250,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+inevent.com,InEvent,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+freshpaint.io,Freshpaint,51-250,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+zeroheight.com,zeroheight,51-250,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+wonderly.com,Wonderly,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+pulley.com,Pulley,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+datasaur.ai,Datasaur,51-250,Google Workspace,aspmx.l.google.com,present,-all,4,reject,false
+benepass.com,Benepass,51-250,Other / Custom SMTP,mxa.us.inbound.cf-emailsecurity.net,present,~all,4,reject,false
+querypie.com,QueryPie AI,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+cortex.io,Cortex,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+tryriot.com,Riot,51-250,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,true
+posthog.com,PostHog,51-250,Google Workspace,aspmx.l.google.com,present,-all,6,quarantine,false
+farmtheory.in,farmtheory,51-250,Google Workspace,aspmx.l.google.com,missing,missing,0,quarantine,false
+electroneek.com,ElectroNeek,51-250,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+bego.ai,BeGo,51-250,Google Workspace,aspmx.l.google.com,missing,missing,0,none,false
+termii.com,Termii,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+ramani.io,Ramani,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+usestable.com,Stable,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+borong.com,borong,51-250,Google Workspace,aspmx.l.google.com,present,-all,2,none,false
+airbyte.com,Airbyte,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+myworkpay.com,Workpay,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+roboflow.com,Roboflow,51-250,Google Workspace,aspmx.l.google.com,present,-all,3,reject,false
+infeedo.ai,inFeedo AI,51-250,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+pave.com,Pave,51-250,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+atomicvest.com,Atomic,51-250,Google Workspace,aspmx.l.google.com,present,-all,7,quarantine,false
+getjusto.com,Justo,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+bik.ai,BIK,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+decentro.tech,Decentro,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+soyhenry.com,HENRY,51-250,Google Workspace,aspmx.l.google.com,present,-all,3,quarantine,false
+arketa.com,Arketa,51-250,Google Workspace,aspmx.l.google.com,present,none,1,reject,false
+supabase.com,Supabase,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+taktile.com,Taktile,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+tryglimpse.com,Glimpse,51-250,Google Workspace,aspmx.l.google.com,present,-all,2,reject,false
+zuddl.com,Zuddl,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,reject,true
+tryfinch.com,Finch,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,reject,false
+fieldguide.com,Fieldguide,51-250,Google Workspace,smtp.google.com,present,~all,2,quarantine,false
+hub.la,Hubla,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+abacum.ai,Abacum,51-250,Google Workspace,smtp.google.com,present,~all,1,reject,false
+gaiia.com,gaiia,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,reject,true
+howdy.com,Howdy.com,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,reject,false
+encord.com,Encord,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,true
+cyble.com,Cyble,51-250,Mimecast,usb-smtp-inbound-1.mimecast.com,present,~all,7,reject,false
+mindee.com,Mindee,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+popl.co,Popl,51-250,Google Workspace,aspmx.l.google.com,present,-all,3,quarantine,false
+rinsed.com,Rinsed,51-250,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+darrow.ai,Darrow,51-250,Google Workspace,aspmx.l.google.com,present,-all,4,reject,false
+quicknode.com,Quicknode,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,reject,true
+clicoh.com,clicOH,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+alokai.com,Alokai,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,none,false
+flutterflow.io,FlutterFlow,51-250,Google Workspace,aspmx.l.google.com,present,~all,7,none,false
+treinta.co,Treinta,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+gigs.com,Gigs,51-250,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,false
+estoca.com.br,Estoca,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,reject,false
+vendease.com,Vendease,51-250,Google Workspace,smtp.google.com,present,~all,2,none,false
+marqvision.com,MarqVision,51-250,Google Workspace,aspmx.l.google.com,present,~all,5,reject,false
+contalink.com,Contalink,51-250,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+rootly.com,Rootly,51-250,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+confidotech.com,Confido,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+advantageclub.co,Advantage Club,51-250,Google Workspace,aspmx.l.google.com,present,-all,7,none,false
+getswipe.in,Swipe,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+doublehq.com,Double,51-250,Google Workspace,aspmx.l.google.com,present,-all,4,quarantine,false
+anakin.io,Anakin,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,true
+tavus.io,Tavus,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,true
+awesomic.com,Awesomic,51-250,Cloudflare Email Routing,route3.mx.cloudflare.net,present,~all,1,missing,false
+verihubs.com,Verihubs,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+onebrief.com,Onebrief,51-250,Google Workspace,smtp.google.com,present,~all,3,reject,false
+cartpanda.com,Cartpanda,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+alephee.com,Aleph Solutions (Alephee),51-250,Microsoft 365,alephee-com.mail.protection.outlook.com,present,-all,2,none,false
+lapzo.com,lapzo,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+pylonump.com,Pylon,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+storylane.io,Storylane,51-250,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+datlo.com,Datlo,51-250,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+stepful.com,Stepful,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+pidedirecto.mx,Pide Directo,51-250,Google Workspace,aspmx.l.google.com,present,?all,1,missing,false
+exa.ai,Exa,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,reject,false
+trytoku.com,Toku,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+complif.com,Complif,51-250,Google Workspace,smtp.google.com,present,~all,4,quarantine,false
+rdash.io,RDash,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+flagright.com,Flagright,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+mintlify.com,Mintlify,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+voize.de,voize,51-250,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+prembly.com,Prembly (formerly Identitypass),51-250,Microsoft 365,prembly-com.mail.protection.outlook.com,present,-all,6,none,false
+dimorder.com,DimOrder,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+broccoli.com,Broccoli AI,51-250,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+iotflows.com,IoTFlows Inc,51-250,Google Workspace,alt2.aspmx.l.google.com,present,-all,3,reject,false
+joinfleek.com,Fleek,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+dealls.com,Dealls – Jobs & Mentoring,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+freshfactory.id,Fresh Factory,51-250,Other / Custom SMTP,mx1.larksuite.com,present,-all,1,missing,false
+credibook.com,CrediBook,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,missing,false
+realitydefender.com,Reality Defender,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+juicebox.ai,Juicebox,51-250,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+peoplebox.ai,Peoplebox.ai,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+kombo.dev,Kombo,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+quindar.space,Quindar,51-250,Microsoft 365,quindar-space.mail.protection.outlook.com,present,-all,2,quarantine,false
+oneleet.com,Oneleet,51-250,Microsoft 365,oneleet-com.mail.protection.outlook.com,present,~all,3,none,false
+avoca.ai,Avoca,51-250,Google Workspace,smtp.google.com,present,-all,3,quarantine,false
+infisical.com,Infisical,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+numeral.com,Numeral,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+fours.com,Fours,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+onshore.com,Onshore,51-250,Microsoft 365,onshore-com.mail.protection.outlook.com,present,-all,2,none,false
+usepylon.com,Pylon,51-250,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+warp.co,Warp,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+bland.com,Bland AI,51-250,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+getprosper.ai,Prosper,51-250,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+lio.ai,Lio (formerly askLio),51-250,Microsoft 365,lio-ai.mail.protection.outlook.com,present,-all,1,quarantine,false
+solveintelligence.com,Solve Intelligence,51-250,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+campfire.ai,Campfire,51-250,Google Workspace,smtp.google.com,present,~all,2,reject,false
+outset.ai,Outset,51-250,Google Workspace,aspmx.l.google.com,present,-all,4,reject,false
+letter.ai,Letter AI,51-250,Google Workspace,smtp.google.com,present,~all,4,quarantine,false
+langdock.com,Langdock,51-250,Google Workspace,aspmx.l.google.com,present,-all,2,reject,false
+happyrobot.ai,HappyRobot,51-250,Other / Custom SMTP,mxa.global.inbound.cf-emailsecurity.net,present,~all,3,quarantine,false
+runtrellis.com,Trellis AI,51-250,Google Workspace,smtp.google.com,present,~all,3,reject,false
+modelml.com,Model ML,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+conveo.ai,Conveo,51-250,Google Workspace,aspmx.l.google.com,present,-all,4,quarantine,false
+throxy.com,throxy,51-250,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+streak.com,Streak,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+leadgenius.com,LeadGenius,11-50,Google Workspace,aspmx.l.google.com,present,~all,6,quarantine,true
+mixrank.com,MixRank,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+videopixie.com,Videopixie,11-50,Google Workspace,aspmx.l.google.com,duplicate_error,~all,1,missing,false
+imgix.com,Imgix,11-50,Google Workspace,aspmx.l.google.com,present,~all,7,reject,true
+demandsphere.com,DemandSphere,11-50,Google Workspace,aspmx.l.google.com,present,~all,9,quarantine,false
+ownlocal.com,OwnLocal,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,none,false
+olark.com,Olark,11-50,Google Workspace,aspmx.l.google.com,present,-all,5,quarantine,false
+volantio.com,Volantio,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+rescuetime.com,RescueTime,11-50,Google Workspace,aspmx.l.google.com,present,-all,5,quarantine,false
+rainforestqa.com,Rainforest,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+mthsense.com,Mth Sense,11-50,Other / Custom SMTP,mx00.ionos.com,present,~all,1,none,false
+zentail.com,Zentail,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+upwave.com,Upwave,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+backerkit.com,BackerKit,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,reject,true
+flightfox.com,Flightfox,11-50,Google Workspace,smtp.google.com,present,~all,3,quarantine,false
+doublerobotics.com,Double Robotics,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+etleap.com,Etleap,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,reject,false
+estimote.com,"Estimote, Inc.",11-50,Google Workspace,smtp.google.com,present,~all,1,missing,false
+piinpoint.com,PiinPoint,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+dyspatch.io,Dyspatch,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+teamnoteapp.com,TeamNote,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+makrwatch.com,Makrwatch,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+getmeadow.com,Meadow,11-50,Google Workspace,aspmx.l.google.com,present,-all,4,none,false
+gemnote.com,Gemnote,11-50,Google Workspace,aspmx.l.google.com,present,-all,3,reject,false
+snapmagic.com,SnapMagic,11-50,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,false
+branch8.com,Branch8,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+confidentlims.com,Confident LIMS,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+fontawesome.com,Font Awesome,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+m.io,Mio,11-50,Google Workspace,aspmx.l.google.com,present,?all,3,reject,false
+gocopia.com,Copia,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,none,false
+gigwell.com,Gigwell,11-50,Google Workspace,aspmx.l.google.com,present,~all,6,none,false
+pocketsuite.io,PocketSuite,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+revl.com,Revl,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+mailtime.com,MailTime,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,true
+castle.io,Castle,11-50,Google Workspace,aspmx.l.google.com,present,-all,4,quarantine,false
+thunkable.com,Thunkable,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+netbeez.net,NetBeez,11-50,Google Workspace,aspmx.l.google.com,present,-all,5,none,false
+boletomovil.com,Livement,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+circa.co,Circa,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+rankscience.com,RankScience,11-50,Google Workspace,aspmx.l.google.com,duplicate_error,~all,4,none,false
+plane.com,Plane,11-50,Google Workspace,smtp.google.com,present,~all,3,reject,false
+upfort.com,Upfort,11-50,Google Workspace,aspmx.l.google.com,present,-all,3,reject,false
+flow.space,Flowspace,11-50,Google Workspace,aspmx.l.google.com,present,-all,7,none,false
+d-id.com,D-ID,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,none,false
+sourceress.com,Sourceress,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+getthematic.com,Thematic,11-50,Google Workspace,aspmx.l.google.com,present,-all,6,quarantine,false
+assembly.com,Assembly,11-50,Google Workspace,smtp.google.com,present,~all,2,quarantine,false
+glowing.io,Glowing.io,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+slite.com,Slite,11-50,Google Workspace,aspmx.l.google.com,present,-all,5,quarantine,false
+sourcify.com,Sourcify,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+cognitionip.com,Cognition IP,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+swayable.com,Swayable,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+activeloop.ai,Activeloop,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,true
+inscribe.ai,Inscribe,11-50,Google Workspace,aspmx.l.google.com,present,-all,6,reject,true
+embeddables.com,Embeddables,11-50,Google Workspace,aspmx.l.google.com,present,-all,2,none,false
+animaapp.com,Anima App,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+bluecargo.io,BlueCargo,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+namesandfaces.com,Names & Faces,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,none,false
+nestorup.com,Nestor,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,none,false
+mutinyhq.com,Mutiny,11-50,Google Workspace,aspmx.l.google.com,present,-all,4,quarantine,false
+juzibot.com,JuziBot,11-50,Other / Custom SMTP,mx01.dm.aliyun.com,present,~all,1,missing,false
+spate.nyc,SPATE,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,reject,false
+ilabservice.ai,iLabService,11-50,Other / Custom SMTP,mx1.larksuite.com,present,-all,1,quarantine,false
+allsome.com,AllSome Fulfillment,11-50,Other / Custom SMTP,mx1.larksuite.com,present,-all,1,missing,false
+sortingrobotics.com,Sorting Robotics,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+patternfast.com,PatternFast (prior: Tailornova/Couturme),11-50,Google Workspace,smtp.google.com,present,~all,2,quarantine,false
+demodesk.com,Demodesk,11-50,Google Workspace,aspmx.l.google.com,present,-all,3,reject,false
+onswitchboard.com,Switchboard,11-50,Google Workspace,smtp.google.com,present,~all,4,quarantine,false
+supernova.io,Supernova,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+termius.com,Termius,11-50,Google Workspace,aspmx.l.google.com,present,-all,4,reject,false
+superorder.com,Superorder,11-50,Google Workspace,aspmx.l.google.com,present,-all,3,reject,false
+mobot.io,Mobot,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+gotlanded.com,Landed,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+dagger.io,Dagger,11-50,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,false
+dover.com,Dover,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+keynua.com,Keynua,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,reject,false
+emilabs.ai,Emi Labs,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+glideapps.com,Glide,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,true
+firstdelivery.com,FIRST,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+outrival.com,"OutRival, Inc.",11-50,Google Workspace,smtp.google.com,present,~all,2,none,false
+openreplay.com,OpenReplay,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+canix.com,Canix,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+joinflo.com,Flo,11-50,Google Workspace,smtp.google.com,present,~all,2,none,false
+wasmer.io,Wasmer,11-50,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+predictleads.com,PredictLeads,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,reject,false
+trella.app,Trella,11-50,Google Workspace,aspmx.l.google.com,missing,missing,0,missing,false
+treble.ai,treble.ai,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+gitstart.com,GitStart,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+inaccord.com,Accord,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+useparagon.com,Paragon,11-50,Google Workspace,aspmx.l.google.com,present,-all,3,quarantine,false
+porter.run,Porter,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+mindsdb.com,MindsDB,11-50,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,false
+explo.co,Explo,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+taiv.tv,Taiv,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+dittowords.com,Ditto,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+ezeit.ai,Eze,11-50,Google Workspace,smtp.google.com,duplicate_error,-all,1,none,false
+fly.io,Fly.io,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+turingsaas.com,Turing Labs Inc.,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+release.com,Release,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,reject,false
+buildbuddy.io,BuildBuddy,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+vori.com,Vori,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,true
+kinter.ai,Kinter,11-50,Google Workspace,smtp.google.com,present,~all,2,none,false
+skypher.co,Skypher,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+recurrency.com,Recurrency,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+zeorouteplanner.com,Zeo Route Planner,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+hiresweet.com,HireSweet,11-50,Google Workspace,aspmx.l.google.com,present,-all,5,reject,false
+raycast.com,Raycast,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+linkana.com,Linkana,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+handl.ai,Handl,11-50,Google Workspace,aspmx.l.google.com,present,-all,5,reject,false
+recall.ai,Recall.ai,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+humanly.io,Humanly,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+luminai.com,Luminai,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+depict.ai,Depict,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+datafold.com,Datafold,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,reject,false
+lightdash.com,Lightdash,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+blueonion.ai,Blue Onion,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+seam.co,Seam,11-50,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+hypotenuse.ai,Hypotenuse AI,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+swif.ai,Swif.ai,11-50,Google Workspace,smtp.google.com,present,-all,4,none,false
+arist.co,Arist,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,reject,false
+doola.com,doola,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+seal.run,Seal,11-50,Google Workspace,smtp.google.com,present,~all,2,quarantine,false
+mesh.ai,Mesh,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,none,false
+wareiq.com,WareIQ,11-50,Google Workspace,aspmx.l.google.com,present,~all,6,none,false
+notabene.id,Notabene,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+tyltgo.com,TyltGO,11-50,Google Workspace,aspmx.l.google.com,present,?all,2,missing,false
+awtomic.com,Awtomic,11-50,Google Workspace,aspmx.l.google.com,missing,missing,0,reject,false
+formal.ai,Formal,11-50,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+laylo.com,Laylo,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+draftwise.com,Draftwise,11-50,Google Workspace,aspmx.l.google.com,present,-all,3,quarantine,false
+mozartdata.com,Mozart Data,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,none,false
+parrotsoftware.io,Parrot Software 🦜,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,none,false
+cloudhumans.com,cloud humans,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+authzed.com,authzed,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+humaans.io,Humaans,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+rocketsdr.ai,RocketSDR,11-50,Google Workspace,smtp.google.com,present,~all,2,none,false
+getspokn.com,Spokn,11-50,Google Workspace,aspmx.l.google.com,present,-all,4,quarantine,false
+signoz.io,SigNoz,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+arnata.com,arnata,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+modernloop.io,ModernLoop,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+weekday.works,Weekday,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+versionstory.com,Version Story Compare,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+firstbase.io,Firstbase.io,11-50,Google Workspace,aspmx.l.google.com,present,-all,6,reject,false
+tryperdiem.com,Per Diem,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+vapi.ai,Vapi,11-50,Google Workspace,smtp.google.com,present,~all,2,reject,false
+topkey.io,Topkey,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+weweb.io,weweb.io,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+briohr.com,BrioHR,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,reject,true
+gimbooks.com,GimBooks,11-50,Other / Custom SMTP,mx.zoho.com,present,~all,2,reject,false
+hudu.com,Hudu,11-50,Microsoft 365,hudu-com.mail.protection.outlook.com,present,-all,4,quarantine,false
+greatquestion.co,Great Question,11-50,Google Workspace,aspmx.l.google.com,present,-all,3,quarantine,false
+opencode.ai,OpenCode,11-50,Other / Custom SMTP,inbound-smtp.us-east-2.amazonaws.com,present,~all,1,quarantine,false
+quotabook.com,QuotaBook,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+toplinepro.com,Topline Pro,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+re2.ai,Resquared,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+zoko.io,ZOKO,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,true
+reclaimprotocol.org,Reclaim Protocol,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+feroot.com,Feroot Security,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,none,false
+soraban.com,Soraban,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+chatwoot.com,Chatwoot,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+infracost.io,Infracost,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+agendapro.com,AgendaPro,11-50,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,true
+svix.com,Svix,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,true
+spline.design,Spline,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+businessonbot.com,BusinessOnBot,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+voosh.ai,Voosh,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+navattic.com,Navattic,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+jiga.io,Jiga,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+waydev.co,Waydev,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+authologic.com,Authologic,11-50,Google Workspace,aspmx.l.google.com,present,~all,6,quarantine,false
+mayan.co,Mayan,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,none,false
+swiftsku.com,SwiftSku,11-50,Google Workspace,aspmx.l.google.com,present,-all,5,none,true
+tryterra.co,Terra API,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+cococart.co,Cococart,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+palettehq.com,PaletteHQ,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+openlayer.com,Openlayer,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+epsilon3.io,Epsilon3,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,reject,true
+hotglue.com,hotglue,11-50,Google Workspace,aspmx.l.google.com,present,-all,1,missing,false
+superwall.com,Superwall,11-50,Google Workspace,aspmx.l.google.com,present,-all,1,quarantine,false
+deskimo.com,Deskimo,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+customily.com,Customily,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,none,false
+abstra.io,Abstra,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+archbee.com,Archbee,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+jestor.com,Jestor,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+replo.app,Replo,11-50,Google Workspace,aspmx.l.google.com,present,?all,2,quarantine,false
+odwen.co.in,ODWEN,11-50,Microsoft 365,odwen-co-in.mail.protection.outlook.com,present,~all,3,quarantine,false
+mobileboost.io,MobileBoost,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+biteninja.com,Bite Ninja,11-50,Google Workspace,aspmx.l.google.com,missing,missing,0,none,false
+getlago.com,Lago,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+dailybot.com,Dailybot,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,reject,true
+konta.com,Konta.com,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+britebenefits.com,Brite,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,none,false
+kodexglobal.com,Kodex,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+usekaya.com,Kaya,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+salarybox.in,SalaryBox,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,none,false
+pluggy.ai,Pluggy,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+testrigor.com,testRigor,11-50,Google Workspace,aspmx.l.google.com,present,-all,3,quarantine,false
+ensoanalytics.com,Enso,11-50,Google Workspace,aspmx.l.google.com,missing,missing,0,none,false
+burodeingresos.com,Buró de Ingresos,11-50,Google Workspace,smtp.google.com,present,~all,1,none,false
+flu.ke,fluke,11-50,Google Workspace,flu.ke,missing,missing,0,missing,false
+warpbuild.com,WarpBuild,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+mindfi.co,MindFi,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+formance.com,Formance,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+coloop.ai,CoLoop,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+oneschema.co,OneSchema,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+getaleph.com,Aleph,11-50,Google Workspace,aspmx.l.google.com,present,-all,2,reject,false
+vincoed.com,Vinco,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+freterium.com,Freterium,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+zensors.com,Zensors,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+portao3.com.br,Portão 3,11-50,Google Workspace,aspmx.l.google.com,missing,missing,0,none,false
+whaly.io,Whaly,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+meticulous.ai,Meticulous,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+writesonic.com,Writesonic,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+trycoast.com,Coast,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+mach9.ai,Mach9,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+noloco.io,Noloco,11-50,Google Workspace,aspmx.l.google.com,present,-all,5,none,false
+tenyks.ai,Tenyks,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+telm.ai,Telmai,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+gogenuity.com,Genuity,11-50,Microsoft 365,gogenuity-com.mail.protection.outlook.com,present,-all,5,quarantine,false
+waterplan.com,Waterplan,11-50,Google Workspace,aspmx.l.google.com,present,-all,3,reject,false
+contraforce.com,ContraForce,11-50,Microsoft 365,contraforce-com.mail.protection.outlook.com,present,-all,3,quarantine,false
+atlas.kitchen,Atlas,11-50,Google Workspace,aspmx.l.google.com,present,none,1,none,false
+plai.io,Plai,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+ahazou.com,Ahazou,11-50,Google Workspace,aspmx.l.google.com,present,-all,3,none,false
+payflow.es,Payflow,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+usenash.com,Nash,11-50,Google Workspace,aspmx.l.google.com,present,-all,3,quarantine,false
+chipax.com,Chipax,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+sully.ai,Sully,11-50,Google Workspace,smtp.google.com,present,-all,3,quarantine,false
+stafbook.com,StafBook,11-50,Google Workspace,aspmx.l.google.com,missing,missing,0,none,false
+comprarapida.co,Compra Rápida,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+growthbook.io,GrowthBook,11-50,Google Workspace,aspmx.l.google.com,present,-all,3,quarantine,false
+useagave.com,Agave,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+sievedata.com,Sieve,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+gotrebol.com,Trébol,11-50,Google Workspace,aspmx.l.google.com,present,-all,2,reject,false
+onorca.dev,Stably AI (Orca),11-50,Cloudflare Email Routing,route2.mx.cloudflare.net,present,~all,1,none,false
+sekilo.com,Sekilo,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+dynamo.ai,Dynamo AI,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+cutr.ai,CUTR,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+kaso.ai,Kaso,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+miggos.com,Miggos,11-50,Google Workspace,smtp.google.com,missing,missing,0,missing,false
+fieldproxy.ai,Fieldproxy,11-50,Google Workspace,aspmx.l.google.com,duplicate_error,~all,3,none,false
+happl.com,Happl,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,none,false
+unlayer.com,Unlayer,11-50,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,false
+munily.com,Munily,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+haddock.app,haddock,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+lexter.ai,Lexter.ai,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+agentnoon.com,Agentnoon,11-50,Proofpoint,mxa-0001b201.gslb.pphosted.com,present,~all,3,quarantine,false
+lancedb.com,LanceDB,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+reforgedlabs.com,Reforged Labs,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+hokali.com,HOKALI,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+axis.xyz,Axis,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+redbrickai.com,RedBrick AI,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+iomete.com,IOMETE,11-50,Google Workspace,aspmx.l.google.com,present,?all,3,quarantine,false
+velt.dev,Velt,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+cogram.com,Cogram,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,reject,false
+getagency.com,Agency,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+dojah.io,Dojah Inc,11-50,Google Workspace,aspmx.l.google.com,present,-all,3,reject,false
+dukesell.com,Dukesell,11-50,Other / Custom SMTP,mx.zoho.com,present,~all,2,reject,false
+smarthelio.com,SmartHelio,11-50,Microsoft 365,smarthelio-com.mail.protection.outlook.com,present,-all,2,none,false
+trackingplan.com,Trackingplan,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+cinder.ai,Cinder,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+botcity.dev,BotCity,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+talentropy.ai,Talentropy.ai,11-50,Google Workspace,smtp.google.com,present,-all,1,none,false
+kular.ai,Kular,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+theneo.io,Theneo,11-50,Google Workspace,aspmx.l.google.com,duplicate_error,~all,1,none,false
+topship.africa,Topship,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,missing,false
+rallyuxr.com,Rally,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+unravelcarbon.com,Unravel Carbon,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+cofactr.com,Cofactr,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+daft.ai,Eventual,11-50,Google Workspace,smtp.google.com,present,~all,1,missing,false
+jutsoo.com,Jutsoo,11-50,Google Workspace,aspmx.l.google.com,present,none,2,quarantine,false
+uselayerup.com,Layerup,11-50,Google Workspace,aspmx.l.google.com,missing,missing,0,none,false
+sigmamind.ai,SigmaMind AI,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+tailor.tech,Tailor,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+devyce.com,Devyce,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+truebiz.io,TrueBiz,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+boostly.com,Boostly,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+numind.ai,NuMind,11-50,Google Workspace,smtp.google.com,present,~all,2,reject,false
+overwatchdata.ai,Overwatch,11-50,Google Workspace,aspmx.l.google.com,missing,missing,0,quarantine,false
+typewise.app,Typewise,11-50,Microsoft 365,typewise-app.mail.protection.outlook.com,present,-all,5,none,false
+newscatcherapi.com,NewsCatcher,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+provision.com,Provision,11-50,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,false
+sytex.io,Sytex,11-50,Google Workspace,aspmx.l.google.com,present,-all,4,quarantine,false
+getthera.com,Thera,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,true
+shipmates.app,Shipmates,11-50,Google Workspace,aspmx.l.google.com,present,?all,3,none,false
+openscale.so,OpenScale,11-50,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+diversion.dev,Diversion,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,true
+aurelian.com,Aurelian,11-50,Google Workspace,smtp.google.com,present,~all,2,reject,false
+usefini.com,Fini,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+getplutto.com,Plutto,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+ekho.com,Ekho,11-50,Google Workspace,smtp.google.com,present,~all,2,none,false
+compup.io,CompUp,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+lamin.ai,Lamin,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+invofox.com,Invofox,11-50,Microsoft 365,invofox-com.mail.protection.outlook.com,present,none,1,quarantine,false
+firecrawl.dev,Firecrawl,11-50,Google Workspace,smtp.google.com,present,~all,3,quarantine,false
+wondercraft.ai,Wondercraft,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+kamion.co,Kamion,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+intunedhq.com,Intuned,11-50,Microsoft 365,intunedhq-com.mail.protection.outlook.com,present,-all,1,quarantine,false
+accessowl.io,AccessOwl,11-50,Google Workspace,smtp.google.com,present,~all,3,reject,true
+materee.id,Materee,11-50,Google Workspace,aspmx.l.google.com,missing,missing,0,missing,false
+middleware.io,Middleware,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+reflex.dev,Reflex,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+trigger.dev,Trigger.dev,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+syncly.app,Syncly,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+credal.ai,Credal.ai,11-50,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+rollstack.com,Rollstack,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+depot.dev,Depot,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+trysalient.com,Salient,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+omnistrate.com,Omnistrate,11-50,Google Workspace,aspmx.l.google.com,present,-all,2,none,false
+vooma.ai,Vooma,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+pirros.com,Pirros,11-50,Google Workspace,smtp.google.com,present,-all,2,none,false
+flower.ai,Flower,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+cosine.sh,Cosine,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+bujeti.com,Bujeti,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+cloudchipr.com,Cloudchipr,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,none,false
+polotab.com,PoloTab,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+extend.ai,Extend,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,true
+floworks.ai,Floworks,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+inkeep.com,Inkeep,11-50,Google Workspace,smtp.google.com,present,~all,1,reject,false
+trytruewind.com,Truewind,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+1stcollab.com,1stCollab,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+variance.com,Variance,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+hona.com,Hona,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+odigos.io,Odigos Technologies Inc.,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+clueso.io,Clueso,11-50,Google Workspace,aspmx.l.google.com,present,-all,9,quarantine,false
+shekelmobility.com,Shekel Mobility,11-50,Google Workspace,aspmx.l.google.com,present,-all,1,quarantine,false
+inbuild.ai,inBuild,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+resend.com,Resend,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,true
+helloconduit.com,Conduit,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+vellum.ai,Vellum,11-50,Google Workspace,smtp.google.com,present,~all,4,none,false
+vector.co,Vector,11-50,Google Workspace,aspmx.l.google.com,duplicate_error,~all,1,reject,false
+metal.ai,Metal,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+escape.tech,Escape,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+cercli.com,Cercli,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+litellm.ai,LiteLLM,11-50,Microsoft 365,litellm-ai.mail.protection.outlook.com,present,-all,1,quarantine,false
+yuma.ai,Yuma AI,11-50,Google Workspace,aspmx.l.google.com,present,-all,3,reject,false
+metal.so,Metal,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+hockeystack.com,HockeyStack,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+artie.com,Artie,11-50,Google Workspace,aspmx.l.google.com,present,-all,1,quarantine,true
+kapa.ai,kapa.ai,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+twenty.com,Twenty,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+elyos.ai,Elyos AI,11-50,Google Workspace,smtp.google.com,present,~all,3,quarantine,false
+hyperbound.ai,Hyperbound,11-50,Google Workspace,smtp.google.com,present,~all,3,reject,false
+aivideo.com,AIVideo.com,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+every.io,Every,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+subsets.com,Subsets,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+withterminal.com,Terminal,11-50,Google Workspace,aspmx.l.google.com,present,-all,1,quarantine,false
+fleetworks.ai,FleetWorks,11-50,Google Workspace,smtp.google.com,present,~all,2,quarantine,false
+skyvern.com,Skyvern,11-50,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+vetrec.io,VetRec,11-50,Microsoft 365,vetrec-io.mail.protection.outlook.com,present,~all,2,reject,false
+maintouch.com,Maintouch,11-50,Google Workspace,smtp.google.com,present,~all,1,none,false
+kobaltlabs.com,Kobalt Labs,11-50,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+bolto.com,Bolto,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,reject,true
+runconverge.com,Converge,11-50,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+vectorshift.ai,VectorShift,11-50,Google Workspace,smtp.google.com,present,~all,1,reject,false
+sendblue.com,Sendblue,11-50,Google Workspace,smtp.google.com,present,~all,1,reject,false
+inventive.ai,Inventive AI,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+santehq.com,Santé,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+tiptap.dev,Tiptap,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+getstrada.com,Strada,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+paradedb.com,ParadeDB,11-50,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+buildtrayd.com,Trayd,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+shadeform.ai,Shadeform,11-50,Microsoft 365,shadeform-ai.mail.protection.outlook.com,present,-all,1,quarantine,false
+giga.ai,Giga,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+aisdr.com,AiSDR,11-50,Google Workspace,smtp.google.com,present,~all,2,quarantine,false
+nowadays.ai,Nowadays,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+driver.ai,Driver,11-50,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+gumloop.com,Gumloop,11-50,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+greptile.com,Greptile,11-50,Google Workspace,smtp.google.com,present,~all,2,quarantine,false
+ubicloud.com,Ubicloud,11-50,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+andonlabs.com,Andon Labs,11-50,Google Workspace,smtp.google.com,present,~all,1,reject,false
+reducto.ai,Reducto,11-50,Google Workspace,smtp.google.com,present,~all,1,none,false
+momentic.ai,Momentic,11-50,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+alex.com,Alex,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+shopgarage.com,Garage,11-50,Google Workspace,smtp.google.com,present,~all,1,none,false
+pointone.com,PointOne,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+furtherai.com,FurtherAI,11-50,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,false
+artisan.co,Artisan,11-50,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,false
+topo.io,Topo,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+zaymo.com,Zaymo,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+respan.ai,Respan,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+tamarind.bio,Tamarind Bio,11-50,Google Workspace,smtp.google.com,present,~all,2,quarantine,false
+sync.so,sync.,11-50,Google Workspace,smtp.google.com,present,~all,2,quarantine,false
+salvy.com.br,Salvy,11-50,Google Workspace,aspmx.l.google.com,present,?all,3,quarantine,false
+open.cx,Open,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+draftaid.io,Draftaid,11-50,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+codeant.ai,CodeAnt AI,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+toma.so,Toma,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+conduit.ai,Conduit,11-50,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+offdeal.io,OffDeal,11-50,Google Workspace,smtp.google.com,present,~all,1,reject,true
+prosights.co,ProSights,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+getjust.ai,JustAI,11-50,Google Workspace,smtp.google.com,present,-all,0,none,false
+triply.co,Triply,11-50,Google Workspace,smtp.google.com,present,-all,3,quarantine,false
+stacksync.com,Stacksync,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+terrakotta.ai,Terrakotta,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+retellai.com,Retell AI,11-50,Google Workspace,smtp.google.com,present,-all,2,reject,false
+datacurve.ai,Datacurve,11-50,Google Workspace,smtp.google.com,present,~all,1,none,false
+rysemarket.com,Ryse,11-50,Google Workspace,smtp.google.com,present,~all,1,none,false
+spurtest.com,Spur,11-50,Microsoft 365,spurtest-com.mail.protection.outlook.com,present,-all,2,missing,false
+reformhq.com,Reform,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+retailreadyai.com,RetailReady,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+coval.dev,Coval,11-50,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+domu.ai,Domu Technology Inc.,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+codeshealth.com,Codes Health,11-50,Other / Custom SMTP,mx.paubox.com,present,~all,1,quarantine,false
+unsloth.ai,Unsloth AI,11-50,Other / Custom SMTP,fwd1.porkbun.com,present,~all,1,quarantine,false
+tabula.de,Tabula,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+parahelp.com,Parahelp,11-50,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+tandemspace.com,Tandem,11-50,Google Workspace,smtp.google.com,missing,missing,0,missing,false
+runpulse.com,Pulse,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+dmodel.ai,d_model,11-50,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+taxgpt.com,TaxGPT,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,reject,false
+kastle.ai,Kastle,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+clearly-ai.com,Clearly AI,11-50,Google Workspace,smtp.google.com,present,~all,1,none,false
+drillbit.com,Drillbit,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+distro.app,Distro,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+zeit-ai.com,Zeit AI,11-50,Google Workspace,smtp.google.com,present,~all,3,reject,false
+intryc.com,Intryc,11-50,Google Workspace,smtp.google.com,present,~all,2,quarantine,false
+usesimple.ai,Simple AI,11-50,Google Workspace,smtp.google.com,present,~all,2,reject,false
+cartage.ai,Cartage,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+autarc.energy,autarc,11-50,Google Workspace,smtp.google.com,present,~all,2,none,false
+oway.io,Oway,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,none,false
+surebright.com,SureBright,11-50,Microsoft 365,surebright-com.mail.protection.outlook.com,present,-all,3,quarantine,false
+nologo.com,No Logo,11-50,Google Workspace,smtp.google.com,missing,missing,0,none,false
+capitol.ai,Capitol AI,11-50,Cloudflare Area 1,mailstream-west.mxrecord.io,present,~all,3,reject,false
+overlap.ai,Overlap,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+arva.ai,Arva AI,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+merlinai.co,Merlin AI,11-50,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+delineate.pro,Delineate,11-50,Google Workspace,smtp.google.com,missing,missing,0,missing,false
+telli.com,telli,11-50,Google Workspace,smtp.google.com,present,~all,3,quarantine,false
+revyl.com,Revyl,11-50,Google Workspace,smtp.google.com,present,-all,0,reject,false
+sandra-ai.com,Sandra AI,11-50,Microsoft 365,sandraai-com01e.mail.protection.outlook.com,present,-all,1,reject,false
+archil.com,Archil,11-50,Microsoft 365,archil-com.mail.protection.outlook.com,present,-all,1,reject,false
+cekura.ai,Cekura,11-50,Google Workspace,smtp.google.com,present,-all,1,none,false
+freebuff.com,Freebuff,11-50,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+beglaubigt.de,Beglaubigt.de,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+crustdata.com,Crustdata,11-50,Other / Custom SMTP,mx.zoho.com,present,~all,3,none,false
+metreecs.com,Metreecs,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+laminar.com,Laminar,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+leapingai.com,Leaping AI,11-50,Microsoft 365,leapingai-com.mail.protection.outlook.com,present,~all,2,none,false
+contrario.ai,Contrario,11-50,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+weaveos.com,Weave,11-50,Google Workspace,smtp.google.com,present,~all,1,reject,true
+salespatriot.com,SalesPatriot,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+cardamon.ai,Cardamon,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+cifrato.ai,Cifrato,11-50,Google Workspace,smtp.google.com,missing,missing,0,missing,false
+operand.com,Operand,11-50,Google Workspace,aspmx.l.google.com,present,-all,1,quarantine,false
+hud.ai,HUD,11-50,Google Workspace,smtp.google.com,present,~all,1,reject,true
+mundoai.world,Mundo AI,11-50,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+calltree.ai,Calltree,11-50,Google Workspace,smtp.google.com,present,~all,2,none,false
+societies.ai,Artificial Societies,11-50,Google Workspace,aspmx.l.google.com,present,-all,1,quarantine,false
+fuseai.com,Fuse AI,11-50,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+afterquery.com,AfterQuery,11-50,Google Workspace,smtp.google.com,present,-all,1,reject,false
+mastra.ai,Mastra,11-50,Google Workspace,smtp.google.com,present,-all,2,quarantine,false
+optifye.ai,Optifye.ai,11-50,Google Workspace,smtp.google.com,missing,missing,0,none,false
+spott.io,Spott,11-50,Microsoft 365,spott-io.mail.protection.outlook.com,present,-all,2,quarantine,false
+mercura.ai,Mercura,11-50,Google Workspace,smtp.google.com,present,~all,2,quarantine,false
+trainloop.ai,TrainLoop,11-50,Google Workspace,smtp.google.com,present,~all,1,reject,false
+getauctor.com,Auctor,11-50,Google Workspace,ms55810524.msv1.invalid,present,~all,2,reject,false
+sixtyfour.ai,Sixtyfour,11-50,Google Workspace,smtp.google.com,present,-all,1,quarantine,true
+ticketwallet.com,Ticket Wallet,11-50,Google Workspace,smtp.google.com,present,~all,1,none,false
+usethirdchair.com,Third Chair,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+usenaive.ai,Naïve,11-50,Google Workspace,smtp.google.com,missing,missing,0,missing,false
+lapel.com,Lapel,11-50,Google Workspace,aspmx.l.google.com,present,-all,1,quarantine,false
+truthsystems.ai,truthsystems,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+lanesurf.com,Lanesurf,11-50,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+wafer.ai,Wafer,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+idler.ai,idler,11-50,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+kernel.sh,KERNEL,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+fleetline.ai,Fleetline,11-50,Google Workspace,smtp.google.com,present,~all,1,none,false
+vulcan.ai,Vulcan Technologies,11-50,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+f2.ai,F2,11-50,Google Workspace,smtp.google.com,present,-all,3,quarantine,false
+brickanta.com,Brickanta,11-50,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+uplane.com,Uplane,11-50,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+bolna.ai,Bolna AI,11-50,Google Workspace,smtp.google.com,missing,missing,0,none,false
+trelium.com,Trelium,11-50,Google Workspace,smtp.google.com,present,~all,2,none,false
+sembleai.com,Semble,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+complydo.io,ComplyDo,11-50,Microsoft 365,complydo-io.mail.protection.outlook.com,present,~all,2,none,false
+getlexi.io,Lexi,11-50,Microsoft 365,getlexi-io.mail.protection.outlook.com,present,-all,3,none,false
+karumi.ai,Karumi,11-50,Google Workspace,smtp.google.com,present,~all,2,none,false
+clickshealth.com,Clicks Health,11-50,Microsoft 365,clickshealth-com.mail.protection.outlook.com,present,-all,1,none,false
+ploy.ai,Ploy,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+didit.me,Didit,11-50,Google Workspace,smtp.google.com,present,-all,1,quarantine,true
+luel.ai,Luel,11-50,Google Workspace,smtp.google.com,present,~all,2,reject,false
+laurence.com,Laurence,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+parameter.ai,Parameter,11-50,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+jinba.io,Jinba,11-50,Google Workspace,smtp.google.com,missing,missing,0,missing,false
+getbalance.ai,Balance,11-50,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+general.legal,General Legal,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+tryvela.ai,Vela,11-50,Google Workspace,aspmx.l.google.com,present,~all,1,reject,true
+fluxcap.com,FluxCap,11-50,Microsoft 365,fluxcap-com.mail.protection.outlook.com,present,-all,1,quarantine,false
+ergodex.ai,Ergodex AI,11-50,Google Workspace,smtp.google.com,missing,missing,0,missing,false
+complir.io,Complir,11-50,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,false
+tolmo.com,Tolmo,11-50,Google Workspace,smtp.google.com,present,~all,1,reject,true
+arzana.com,Arzana,11-50,Google Workspace,smtp.google.com,present,~all,1,reject,false
+ooakdata.com,Ooak Data,11-50,Google Workspace,smtp.google.com,present,~all,1,none,false
+synaraops.com,Synara,11-50,Google Workspace,smtp.google.com,present,~all,1,none,false
+perit.ai,Perit.AI,11-50,Google Workspace,smtp.google.com,present,~all,1,none,false
+verdun.ai,Verdun,11-50,Google Workspace,smtp.google.com,missing,missing,0,missing,false
+screenleap.com,Screenleap,1-10,Google Workspace,smtp.google.com,present,~all,3,none,false
+tumult.com,Tumult,1-10,Other / Custom SMTP,tumult-com.p10.spamhero.com,present,~all,5,missing,false
+workflowy.com,WorkFlowy,1-10,Google Workspace,aspmx.l.google.com,present,~all,5,reject,false
+ninite.com,Ninite,1-10,Google Workspace,aspmx.l.google.com,present,~all,4,none,false
+virtualmin.com,Virtualmin,1-10,Other / Custom SMTP,mail.virtualmin.com,present,-all,4,missing,false
+octavewealth.com,OctaveWealth,1-10,Google Workspace,aspmx.l.google.com,present,-all,2,reject,false
+circuitlab.com,CircuitLab,1-10,Google Workspace,aspmx.l.google.com,present,~all,4,missing,false
+asseta.com,Asseta,1-10,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+emailio.com,Emailio,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,missing,false
+zinc.com,Zinc,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+shipbob.com,ShipBob,1-10,Microsoft 365,shipbob-com.mail.protection.outlook.com,present,~all,1,quarantine,false
+sailsjs.com,Sails Co.,1-10,Other / Custom SMTP,mail.protonmail.ch,present,~all,4,none,false
+ebrandvalue.com,eBrandvalue,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+teabot.com,teaBOT,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+stealthworker.com,Stealth Worker,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+netomi.com,Netomi,1-10,Google Workspace,aspmx.l.google.com,present,~all,5,reject,false
+paveai.com,Pave,1-10,Google Workspace,aspmx.l.google.com,present,-all,3,missing,false
+quiltdata.com,Quilt Data,1-10,Microsoft 365,quiltdata-com.mail.protection.outlook.com,present,~all,2,none,false
+voiceops.com,Voiceops,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,true
+upcall.com,Upcall,1-10,Google Workspace,aspmx.l.google.com,present,~all,4,none,false
+fastjvm.com,FastJVM,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+getofficely.com,Officely,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+10by10.io,10 By 10,1-10,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+followupthen.com,FollowUpThen,1-10,Other / Custom SMTP,inbound-smtp.us-east-1.amazonaws.com,present,~all,2,quarantine,false
+candidately.com,Candidately,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,missing,false
+observantai.com,Observant AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+keyvalues.com,Key Values,1-10,Google Workspace,aspmx.l.google.com,duplicate_error,~all,1,none,false
+draftbit.com,Draftbit,1-10,Google Workspace,aspmx.l.google.com,present,-all,3,quarantine,false
+meitre.com,Meitre,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+tequitable.com,tEQuitable,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+collegepulse.com,College Pulse,1-10,Google Workspace,aspmx.l.google.com,present,none,1,reject,false
+vimcal.com,Vimcal,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+tallpoppy.com,Tall Poppy,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+quickchat.ai,Quickchat AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+flockjay.com,Flockjay,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+ultralig.ht,Ultralight,1-10,Google Workspace,aspmx.l.google.com,present,?all,2,none,false
+spirelawfirm.com,Spire Law,1-10,Microsoft 365,spirelawfirm-com.mail.protection.outlook.com,present,-all,1,missing,false
+sunsama.com,Sunsama,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+dyneti.com,Dyneti Technologies,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+sapling.ai,Sapling.ai,1-10,Google Workspace,aspmx.l.google.com,present,-all,4,quarantine,false
+avo.app,Avo,1-10,Google Workspace,aspmx.l.google.com,present,-all,3,quarantine,true
+pyxai.com,Pyxai,1-10,Other / Custom SMTP,plsmtp1.hushmail.com,missing,missing,0,quarantine,false
+usecaribou.com,Caribou,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,quarantine,false
+auravision.ai,Aura Vision,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+getdockup.com,Dockup,1-10,Other / Custom SMTP,eforward1.registrar-servers.com,present,~all,1,missing,false
+cosmicjs.com,Cosmic,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+matagora.com,matagora,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,none,false
+wellprincipled.com,Well Principled,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+jupiter.co,Jupiter,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+finlens.app,Finlens,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+holygrail.ai,Holy Grail,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,missing,false
+traces.ai,Traces,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,quarantine,false
+getflowbot.com,Flowbot,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,missing,false
+taskade.com,Taskade,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,true
+flowglad.com,Flowglad,1-10,Google Workspace,smtp.google.com,present,~all,2,reject,false
+polytomic.com,Polytomic,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+letterdrop.com,Letterdrop,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+openunit.com,OpenUnit,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+adenhq.com,Aden,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+basedash.com,Basedash,1-10,Google Workspace,aspmx.l.google.com,present,-all,3,reject,false
+infield.ai,Infield,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,missing,false
+signadot.com,Signadot,1-10,Google Workspace,smtp.google.com,present,~all,2,quarantine,false
+operator.io,Operator.io,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,missing,false
+logarithmlabs.com,Logarithm Labs,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+salesform.com,Salesform,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+tryresponse.com,Response,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+quill.co,Quill,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+todesktop.com,ToDesktop,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+jitter.video,Jitter,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+odastudio.ai,Oda,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+send.ng,SEND,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+jetadmin.io,Jet Admin,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+ukama.com,Ukama,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+supertokens.com,SuperTokens,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+speedscale.com,Speedscale,1-10,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,false
+cradlefinance.com,Cradle,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,missing,false
+stackerhq.com,Stacker,1-10,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+hellometer.io,Hellometer,1-10,Google Workspace,aspmx.l.google.com,present,-all,3,none,false
+mailwarm.com,Mailwarm,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+tella.com,Tella,1-10,Google Workspace,aspmx.l.google.com,present,-all,3,reject,false
+farel.io,Farel,1-10,Google Workspace,aspmx.l.google.com,present,-all,4,quarantine,true
+dataland.io,Dataland,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+akiflow.com,Akiflow,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+trymito.io,Mito,1-10,Other / Custom SMTP,inbound-smtp.us-east-1.amazonaws.com,present,~all,1,quarantine,false
+webiny.com,Webiny,1-10,Google Workspace,aspmx.l.google.com,present,~all,6,reject,false
+thethirdplace.is,The Third Place,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+taloflow.ai,Taloflow,1-10,Google Workspace,aspmx.l.google.com,present,-all,5,none,false
+powerrouter.io,PowerRouter,1-10,Google Workspace,aspmx.l.google.com,present,~all,4,reject,false
+usebluelight.com,Bluelight,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+tupelosmb.com,Tupelo,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+avocadopos.com,Avocado,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,none,false
+trysmartcuts.com,Smartcuts,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+axiom.ai,Axiom.ai,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+cashbook.in,CashBook,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+prequel.co,Prequel,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+getsupadock.com,Supadock,1-10,Google Workspace,smtp.google.com,missing,missing,0,missing,false
+expent.ai,Expent Inc,1-10,Google Workspace,aspmx.l.google.com,present,~all,4,reject,false
+parsagon.io,Parsagon,1-10,Google Workspace,aspmx.l.google.com,present,?all,2,reject,false
+pangea.app,Pangea.app,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+logica.cloud,Logica,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+true3d.com,True3D,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+grey-wing.com,Greywing,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+blaze.today,Text Blaze,1-10,Google Workspace,alt2.aspmx.l.google.com,present,~all,1,quarantine,false
+lighttwist.com,LightTwist,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+logisticsos.com,LogisticsOS,1-10,Microsoft 365,logisticsos-com.mail.protection.outlook.com,missing,missing,0,reject,false
+flextock.com,Flextock,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+rulebricks.com,Rulebricks,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+helloseer.com,Seer,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+thanksroger.com,ROGER,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,true
+venu3d.com,Venu AI,1-10,Microsoft 365,venu3d-com.mail.protection.outlook.com,present,-all,1,missing,false
+manara.tech,Manara,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+compose.ai,Compose.ai,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+usehaystack.io,Haystack,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+alpas.ai,Alpas,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+floweq.com,FlowEQ,1-10,Google Workspace,aspmx.l.google.com,present,-all,9,quarantine,false
+jetdocs.io,Jetdocs,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+axolo.co,Axolo,1-10,Google Workspace,aspmx.l.google.com,duplicate_error,-all,1,reject,false
+wasp-lang.dev,Wasp,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,none,false
+hoop.dev,hoop.dev,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+arpio.io,Arpio,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+magicbell.com,MagicBell,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,none,false
+chorussleep.com,Chorus Sleep,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+blixo.com,Blixo,1-10,Other / Custom SMTP,mailserver.purelymail.com,present,~all,5,none,false
+artillery.io,Artillery,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+pipekit.io,Pipekit,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+varos.com,Varos,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+flow.club,Flow Club,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+potion.ai,Potion,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+affogato.ai,Affogato AI,1-10,Other / Custom SMTP,mx1.privateemail.com,present,~all,2,quarantine,false
+coulomb.ai,Coulomb AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+salarybook.co.in,SalaryBook,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+zazos.com,zaz⚡️os,1-10,Google Workspace,aspmx.l.google.com,present,-all,2,reject,false
+rivia.ai,Rivia.AI,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,none,false
+echoeshq.com,Echoes HQ,1-10,Google Workspace,aspmx.l.google.com,present,?all,2,reject,false
+getcabal.com,Cabal,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+plusidentity.com,PlusIdentity,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+sentiyen.com,Sentiyen,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+hyperbrowser.ai,Hyperbrowser,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+algoviral.com,AlgoViral,1-10,Google Workspace,smtp.google.com,present,~all,2,reject,false
+aitechpacks.com,AI Tech Packs,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+tiriel.ai,Tiriel AI,1-10,Google Workspace,smtp.google.com,missing,missing,0,missing,false
+cloudanix.com,Cloudanix,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+cero.ai,Cero,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+matidor.com,Matidor.com,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+geostar.ai,Geostar,1-10,Google Workspace,smtp.google.com,present,~all,2,quarantine,false
+infiuss.com,Infiuss Health,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,missing,false
+mergent.co,Mergent,1-10,Cloudflare Email Routing,route3.mx.cloudflare.net,present,~all,1,missing,false
+sequinai.com,Sequin,1-10,Google Workspace,smtp.google.com,present,~all,1,reject,false
+mallocprivacy.com,Malloc Inc,1-10,Microsoft 365,mallocprivacy-com.mail.protection.outlook.com,present,-all,1,none,false
+whalesync.com,Whalesync,1-10,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,false
+getdot.ai,GetDot,1-10,Microsoft 365,getdot-ai.mail.protection.outlook.com,present,~all,3,reject,false
+stardex.com,Stardex,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,missing,false
+encuadrado.com,Encuadrado,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,true
+protex.ai,Protex AI,1-10,Google Workspace,smtp.google.com,present,~all,4,quarantine,false
+endla.com,Endla,1-10,Microsoft 365,endla-com.mail.protection.outlook.com,present,-all,1,none,false
+hudson-labs.com,Hudson Labs (formerly Bedrock AI),1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+infer.so,Infer,1-10,Google Workspace,alt1.aspmx.l.google.com,present,~all,1,reject,false
+vibekanban.com,Vibe Kanban,1-10,Google Workspace,smtp.google.com.vibekanban.com,missing,missing,0,none,false
+shape.xyz,Shape,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+idemeum.com,idemeum,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+orderli.com,Orderli,1-10,Google Workspace,aspmx.l.google.com,present,~all,7,none,false
+strideq.com,StrideQ,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+hirebolt.com,Hirebolt,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+therify.co,Therify,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+crew.work,Crew,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+getbirdie.io,Birdie,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+evidence.dev,Evidence,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+sitenna.com,Sitenna,1-10,Microsoft 365,sitenna-com.mail.protection.outlook.com,present,-all,2,none,false
+aviator.co,Aviator,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+at.cafe,Café,1-10,Google Workspace,aspmx.l.google.com,present,-all,3,reject,false
+lightly.ai,Lightly,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+safermgmt.com,Safer Management,1-10,Google Workspace,aspmx.l.google.com,duplicate_error,~all,1,none,false
+beau.to,Beau,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+attack.capital,Attack Capital,1-10,Google Workspace,smtp.google.com,missing,missing,0,missing,false
+silkchart.com,SilkChart,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+strac.io,Strac,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+capuchin.ai,Capuchin,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+ravion.com,Ravion,1-10,Google Workspace,smtp.google.com,present,~all,2,quarantine,false
+trellus.ai,Trellus,1-10,Microsoft 365,trellus-ai.mail.protection.outlook.com,present,-all,1,missing,false
+promptloop.com,PromptLoop,1-10,Google Workspace,alt1.aspmx.l.google.com,present,~all,1,quarantine,false
+hellocozmo.ai,Cozmo AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+sota2.com,Sota2,1-10,Cloudflare Email Routing,route1.mx.cloudflare.net,present,~all,2,quarantine,false
+loops.so,Loops,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,true
+axross.co,Axross Pte Ltd,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+withblaze.app,Blaze,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+spinach.ai,Spinach AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+nyckel.com,Nyckel,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,reject,true
+teamout.com,TeamOut,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+instant.ca,Instant Labs,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+upswell.ai,Bobidi,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+hyperbeam.com,Hyperbeam,1-10,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,true
+embeddedlabs.ai,Embedded Labs,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+versableai.com,Versable,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+lightmeter.io,Lightmeter,1-10,Other / Custom SMTP,mail.lightmeter.io,present,-all,1,reject,false
+mosaicvoice.ai,MosaicVoice,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+beam.cloud,Beam,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+bunkyr.com,Bunkyr,1-10,Other / Custom SMTP,in1-smtp.messagingengine.com,present,?all,1,missing,false
+dartai.com,Dart,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+palitronica.com,Palitronica Inc,1-10,Microsoft 365,palitronica-com.mail.protection.outlook.com,present,-all,4,none,false
+groundmail.dev,Groundmail,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,true
+getsphere.com,Sphere,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+refinetrain.ai,RefineTrain AI,1-10,Google Workspace,smtp.google.com,present,~all,1,reject,false
+siftly.ai,Siftly,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+complete.so,Complete,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+sero.so,Sero,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+cotera.co,Cotera,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+strongcompute.com,Strong Compute,1-10,Google Workspace,aspmx.l.google.com,present,-all,2,none,false
+subscriptionflow.com,SubscriptionFlow,1-10,Google Workspace,aspmx.l.google.com,present,~all,5,reject,false
+getconvoy.io,Convoy,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+sprites.ai,Sprites,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,missing,false
+simplifyd.com,Simplifyd Systems,1-10,Google Workspace,mail.why.email,present,~all,1,none,false
+airworkhq.com,Airwork,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+take.app,Take App,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,none,false
+nullstone.io,Nullstone,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+vimmerse.net,Vimmerse,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+rome.ai,Rome AI,1-10,Google Workspace,smtp.google.com,present,-all,1,reject,false
+brainboard.co,Brainboard,1-10,Google Workspace,aspmx.l.google.com,present,-all,3,reject,true
+aldro.com,Aldro,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+joinattain.com,Attain,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+argument.xyz,Argument Computer Corporation,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+propelauth.com,PropelAuth,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+fogbender.com,Fogbender,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+blink.new,Blink,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+workflow86.com,Workflow86,1-10,Microsoft 365,workflow86-com.mail.protection.outlook.com,present,-all,1,quarantine,false
+kenobi.ai,Kenobi,1-10,Google Workspace,smtp.google.com,present,~all,1,reject,false
+netmaker.io,Netmaker,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+powerhouseai.com,Powerhouse AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+queryvary.com,Query Vary,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+cinapse.io,Cinapse,1-10,Google Workspace,aspmx.l.google.com,present,-all,2,reject,false
+mspilot.io,MSPilot,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+karatelabs.io,Karate Labs,1-10,Microsoft 365,karatelabs-io.mail.protection.outlook.com,present,-all,2,quarantine,false
+onboard.io,Onboard.io,1-10,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,false
+lizza.link,Lizza,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+massdriver.cloud,Massdriver,1-10,Google Workspace,aspmx.l.google.com,present,-all,3,reject,false
+banabo.io,Banabo,1-10,Other / Custom SMTP,eforward1.registrar-servers.com,present,~all,1,missing,false
+wolfia.com,Wolfia,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+chordio.com,Chordio,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+getelessar.com,Elessar,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+julius.ai,Julius,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,reject,true
+ciro.io,Ciro,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+versa.org,Versa,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,reject,true
+buntinglabs.com,Bunting Labs,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+blitzgraph.com,Blitz,1-10,Cloudflare Email Routing,route2.mx.cloudflare.net,present,~all,1,missing,false
+impractical.ai,Impractical,1-10,Google Workspace,smtp.google.com,missing,missing,0,reject,false
+trychamp.co,Champ,1-10,Google Workspace,smtp.google.com,present,~all,2,missing,false
+usebluehill.com,BlueHill Payments,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+paragon.ai,Paragon AI,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+midplane.ai,Midplane,1-10,Google Workspace,smtp.google.com,present,~all,0,none,false
+disclo.com,Disclo,1-10,Google Workspace,aspmx.l.google.com,present,-all,3,none,false
+cashboard.co,Cashboard,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+startraven.com,Raven,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+activepieces.com,Activepieces,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+windmill.dev,Windmill,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,true
+popsy.ai,Popsy,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+aragorn.ai,Aragorn AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+hypestream.io,Hypestream,1-10,Other / Custom SMTP,mx1.improvmx.com,present,~all,1,none,false
+namecard.ai,Namecard.ai,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+flairlabs.ai,Flair Labs,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+unify.ai,Unify,1-10,Google Workspace,smtp.google.com,present,~all,1,reject,false
+biggerpicture.co,BiggerPicture,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+slidely.ai,Slidely AI,1-10,Microsoft 365,slidely-ai.mail.protection.outlook.com,present,~all,2,reject,true
+100x.bot,100x,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+coris.ai,Coris,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+pluralith.com,Pluralith,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+mayalabs.io,Maya Labs,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,true
+getrima.ai,Rima AI (formerly Garage),1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+cobbery.com,Cobbery,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+featherhq.com,Feather,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+search-artemis.com,Artemis Search,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+relate.so,Relate,1-10,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+ad.army,Ad Army,1-10,Google Workspace,smtp.google.com,missing,missing,0,none,false
+sanifu.ai,Sanifu,1-10,Microsoft 365,sanifu-ai.mail.protection.outlook.com,present,~all,3,quarantine,false
+botonapp.com,Boton,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+avina.io,Avina,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+sunpia.io,Sunpia,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+uselevers.com,Levers,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+substrateco.xyz,Substrate,1-10,Other / Custom SMTP,receive.forge.rmta.net,missing,missing,0,none,false
+useclearline.com,Clearline,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+movinglake.com,MovingLake,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+getcone.io,Cone,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+withchima.com,Chima,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+integrated-reasoning.com,Integrated Reasoning,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+gosameday.com,Sameday,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+zudo.work,Zudo,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+designbase.com,Designbase,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+matano.dev,Matano,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+drdroid.io,DrDroid,1-10,Google Workspace,aspmx.l.google.com,present,-all,3,reject,false
+magicpatterns.com,Magic Patterns,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+pigeondocuments.com,Pigeon,1-10,Google Workspace,aspmx.l.google.com,present,~all,5,quarantine,true
+backdropagent.com,Backdrop,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+flexdesk.com,FlexDesk,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+trackstarhq.com,Trackstar,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+hammr.com,Hammr,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+nango.dev,Nango,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+double.bot,Double – Coding Copilot,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+getversive.com,Versive,1-10,Google Workspace,smtp.google.com,present,-all,1,reject,false
+zerodev.app,ZeroDev,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+trynarrative.com,Narrative,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+launchflow.com,LaunchFlow,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+poplarml.com,PoplarML,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+coperniq.io,Coperniq,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+linkgrep.com,LinkGrep,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+alloy.app,Alloy,1-10,Google Workspace,smtp.google.com,present,~all,1,reject,false
+gooseworks.ai,Gooseworks,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+repacket.com,Repacket,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+frigade.com,Frigade,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+usehaven.ai,Haven,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+dream3d.com,Dream3D,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+truthsuite.com,DataSuite,1-10,Google Workspace,smtp.google.com,missing,missing,0,none,false
+co.dev,co.dev,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+relace.ai,Relace,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+aqueduct.sh,Aqueduct,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+propexo.com,Propexo,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+plutis.io,Plutis,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,missing,false
+wildmoose.ai,Wild Moose,1-10,Google Workspace,aspmx.l.google.com,present,~all,4,reject,false
+shortloop.dev,ShortLoop,1-10,Google Workspace,smtp.google.com,present,~all,2,reject,false
+buildjet.com,BuildJet,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+tableflow.com,TableFlow,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+icepanel.io,IcePanel,1-10,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,false
+portalform.com,Portalform,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+compliantllm.com,compliant-llm,1-10,Other / Custom SMTP,fwd1.porkbun.com,present,~all,1,none,false
+boundaryml.com,Boundary,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+sage-ai.dev,Sage AI,1-10,Other / Custom SMTP,mail.protonmail.ch,present,~all,1,quarantine,false
+sherloqdata.io,Sherloq,1-10,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,false
+noya.io,Noya Software,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,missing,false
+fastgen.com,Fastgen,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+retape.ai,Retape,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+magnaplay.com,MagnaPlay,1-10,Other / Custom SMTP,,present,-all,0,missing,false
+coldreach.ai,Coldreach,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+mantys.io,Mantys,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+hyperdesk.com,Hyperdesk,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+invopop.com,Invopop,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+rivet.dev,Rivet,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,missing,false
+usehindsight.com,Hindsight,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+commonpaper.com,Common Paper,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+unstatiq.com,Unstatiq,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+trysuperapi.com,SuperAPI,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,quarantine,false
+berryai.com,Berry,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+withedge.com,Edge,1-10,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,false
+veratainsight.com,Verata,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+pier-finance.com,Pier,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+texel.ai,Texel.ai,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+skyhook.io,Skyhook,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+askkyber.com,Kyber,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+lightski.com,Lightski,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+vendora.io,Vendora,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+getadri.ai,Adri AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+finta.com,Finta,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+speedylabs.ai,Speedy Labs,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+speccheckrx.com,SpecCheck,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+kino.ai,Kino AI,1-10,Google Workspace,smtp.google.com,present,~all,2,quarantine,true
+reworkd.ai,Reworkd,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+withhuman.ai,withHuman,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+withlinc.com,Linc.,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+magicloops.dev,Magic Loops,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+zeloscloud.io,Zelos Cloud,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+cedana.ai,Cedana,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+opentools.com,OpenTools,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,missing,false
+trycontour.com,Contour,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+mandel.ai,Mandel AI,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+talc.ai,Talc,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+airgoods.com,Airgoods,1-10,Google Workspace,aspmx.l.google.com,present,-all,2,none,false
+getrevamp.ai,Revamp,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+getcore.me,CORE,1-10,Other / Custom SMTP,inbound-smtp.us-east-1.amazonaws.com,missing,missing,0,quarantine,false
+getspine.ai,Spine AI,1-10,Google Workspace,smtp.google.com,present,~all,2,none,false
+sid.ai,SID,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,reject,true
+alguna.com,Alguna,1-10,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,true
+parea.ai,Parea,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+getventa.ai,Venta AI,1-10,Microsoft 365,getventa-ai.mail.protection.outlook.com,present,-all,2,reject,false
+punchcard.com,Punchcard,1-10,Microsoft 365,punchcard-com.mail.protection.outlook.com,present,~all,2,reject,true
+bronco.ai,Bronco AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+kite.video,Kite,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+docsum.ai,Docsum,1-10,Google Workspace,smtp.google.com,present,~all,1,reject,false
+arcimus.com,Arcimus,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,missing,false
+corgea.com,Corgea,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+menza.ai,Menza,1-10,Google Workspace,smtp.google.com,present,~all,2,quarantine,false
+repaint.com,Repaint,1-10,Google Workspace,smtp.google.com,present,~all,2,none,false
+usemargin.com,Margin,1-10,Google Workspace,smtp.google.com,present,~all,3,none,false
+usedialtone.com,Dialtone,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+hirosecure.com,Hiro,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+harnessrouter.ai,HarnessRouter,1-10,Google Workspace,smtp.google.com,present,-all,2,quarantine,false
+refine.dev,refine,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+candoriq.com,CandorIQ,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+withsurface.com,Surface Labs,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+mavenbio.com,Maven Bio,1-10,Google Workspace,smtp.google.com,missing,missing,0,none,true
+upstream.do,Upstream,1-10,Google Workspace,aspmx.l.google.com,present,?all,2,quarantine,false
+metalware.com,Metalware,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+midrender.com,Midrender,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+aglide.com,Aglide,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+gladestudio.ai,Glade,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+guac.com,Guac,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,missing,false
+rimward.ai,Rimward,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+apoxy.dev,Apoxy,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+trainy.ai,Trainy,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+osium.ai,Osium AI,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+energent.ai,Energent AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+inletai.com,Inlet,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+rankai.ai,Rankai,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+sola-solutions.com,Sola,1-10,Google Workspace,smtp.google.com,present,-all,1,reject,false
+automorphic.ai,Automorphic,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,none,false
+baserun.ai,Baserun,1-10,Google Workspace,smtp.google.com,missing,missing,0,none,false
+safetykit.com,SafetyKit,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+disputeninja.ai,DisputeNinja,1-10,Google Workspace,smtp.google.com,present,~all,1,missing,false
+poh.org,Proof of Human,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+silimate.com,Silimate,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+sudocode.ai,sudocode,1-10,Google Workspace,smtp.google.com,missing,missing,0,missing,false
+cedalio.com,Cedalio,1-10,Google Workspace,aspmx.l.google.com,present,-all,2,none,false
+tryterracotta.com,Terracotta AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+fiber.ai,Fiber AI,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,missing,false
+recipeui.com,RecipeUI,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,missing,false
+minded.com,Minded,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+getcargo.io,Cargo,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+itsaffinity.com,Affinity,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+usetwine.com,Twine,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+morphllm.com,Morph,1-10,Google Workspace,aspmx.l.google.com,present,-all,2,quarantine,false
+truemetrics.io,truemetrics,1-10,Google Workspace,aspmx.l.google.com,present,-all,2,none,false
+opensteer.com,Opensteer,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+tempo.new,Tempo,1-10,Google Workspace,smtp.google.com,present,~all,2,reject,false
+statular.com,Statular,1-10,Google Workspace,smtp.google.com,present,~all,1,reject,false
+orbio.earth,Orbio Earth,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+letterbook.ai,Letterbook,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+upsolve.ai,Upsolve AI,1-10,Google Workspace,smtp.google.com,present,~all,2,reject,false
+drymerge.com,DryMerge,1-10,Google Workspace,smtp.google.com,present,~all,2,none,false
+duckie.ai,Duckie,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+pokalabs.com,Poka Labs,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+usesaga.ai,Saga AI,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+joinnewton.com,Newton,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+malibou.com,malibou,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+withpretzel.com,Pretzel AI,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+ncompass.tech,nCompass Technologies,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+keystroke.ai,Keystroke,1-10,Google Workspace,smtp.google.com,present,~all,1,reject,false
+agenticlabs.com,Agentic Labs,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+usecarousel.com,Carousel Technologies,1-10,Microsoft 365,usecarousel-com.mail.protection.outlook.com,present,-all,1,none,false
+breezlabs.com,Breez Labs,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+wavelength.cx,Wavelength,1-10,Google Workspace,smtp.google.com,missing,missing,0,missing,false
+paradigmai.com,Paradigm,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+getroe.ai,ROE,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+octolane.com,Octolane AI,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,reject,true
+simplex.sh,Simplex,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+ecliptor.ai,Ecliptor,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+yonedalabs.com,Yoneda Labs,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+atopile.io,atopile,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+trypartnerhq.com,PartnerHQ,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+onegrep.dev,OneGrep,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+cloudcruise.com,CloudCruise,1-10,Other / Custom SMTP,yjzyqqyxntft.fips.jshu.mail-manager-smtp.amazonaws.com,present,~all,1,reject,false
+meticulate.ai,Meticulate,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+monumint.com,Monumint,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+guidelabs.ai,Guide Labs,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+lemonslice.com,LemonSlice,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+cpgscout.ai,Scout,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+pandas-ai.com,PandasAI,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,missing,false
+vibrantlabs.com,Vibrant Labs,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+feldy.ai,Feldy,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+usecentralize.com,Centralize,1-10,Google Workspace,smtp.google.com,present,~all,1,reject,false
+pazi.ai,Pazi,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+usesolari.ai,Solari AI,1-10,Google Workspace,smtp.google.com,present,~all,1,missing,false
+dimehealth.ai,Dime,1-10,Google Workspace,smtp.google.com,present,~all,1,reject,false
+ellipsis.dev,Ellipsis,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+metofico.com,Metofico,1-10,Google Workspace,aspmx.l.google.com,present,~all,4,quarantine,false
+bilanc.co,Bilanc,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+superagent.sh,Superagent,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+joincarma.com,Carma,1-10,Google Workspace,smtp.google.com,present,~all,1,reject,false
+getaftercare.com,Aftercare,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+shiboleth.ai,Shiboleth,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,missing,false
+overeasy.sh,Overeasy,1-10,Other / Custom SMTP,eforward1.registrar-servers.com,present,~all,1,missing,false
+voicepanel.com,Voicepanel,1-10,Google Workspace,smtp.google.com,present,~all,1,reject,false
+opencall.ai,Opencall,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+clarum.ai,Clarum,1-10,Google Workspace,smtp.google.com,present,~all,1,reject,false
+manifoldfreight.com,Manifold Freight,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+centauri-ai.tech,Centauri AI,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+raindrop.ai,Raindrop,1-10,Google Workspace,smtp.google.com,present,~all,3,reject,false
+getdiana.com,Diana,1-10,Google Workspace,smtp.google.com,missing,missing,0,none,false
+tryrisotto.com,Risotto,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+circleback.ai,Circleback,1-10,Google Workspace,smtp.google.com,present,-all,3,reject,true
+artosai.com,Artos,1-10,Microsoft 365,artosai-com.mail.protection.outlook.com,present,-all,2,reject,false
+brainbaselabs.com,Brainbase Labs,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+getalai.com,Alai,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+openmart.com,Openmart,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+getzep.com,Zep AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+hatchet.run,Hatchet,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+downlink.dev,Downlink,1-10,Google Workspace,smtp.google.com,missing,missing,0,missing,false
+sparkhq.ai,Spark,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+camelai.com,camelAI,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,quarantine,false
+useocular.com,Ocular AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+basepilot.com,Basepilot,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+getveles.com,Veles,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+commodityai.io,CommodityAI,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+marblism.com,Marblism,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,true
+withoverheard.com,Overheard,1-10,Google Workspace,smtp.google.com,present,~all,1,reject,false
+silogy.io,Silogy,1-10,Google Workspace,aspmx.l.google.com,missing,missing,0,missing,false
+voxopsai.com,VoxOps AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+integuru.com,Integuru,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+forgehq.com,Forge,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+latted.com,Latted,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+renderlet.com,renderlet,1-10,Microsoft 365,renderlet-com.mail.protection.outlook.com,present,-all,1,missing,false
+dragoneye.ai,Dragoneye,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+thevibecompany.co,The Vibe Company,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+withtower.com,Tower,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,reject,false
+kater.ai,kater.ai,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+blacksmith.sh,Blacksmith,1-10,Google Workspace,aspmx.l.google.com,present,-all,2,reject,false
+yarn.so,Yarn,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+repromptai.com,Reprompt,1-10,Google Workspace,smtp.google.com,present,~all,1,reject,false
+getcrux.ai,GetCrux,1-10,Google Workspace,smtp.google.com,present,~all,1,reject,false
+million.dev,Million,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+joinforge.app,Forge Rewards,1-10,Google Workspace,aspmx.l.google.com,duplicate_error,~all,1,none,false
+indemni.com,Indemni,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+augmentinc.co,Augment Inc.,1-10,Other / Custom SMTP,mx1.improvmx.com,present,~all,1,missing,false
+mirurobotics.com,Miru,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+spherecast.ai,Spherecast,1-10,Google Workspace,smtp.google.com,present,~all,2,quarantine,false
+apten.ai,Apten,1-10,Microsoft 365,apten-ai.mail.protection.outlook.com,present,-all,1,reject,false
+superunit.com,Superunit,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+doublezero.tech,Doublezero,1-10,Other / Custom SMTP,eforward1.registrar-servers.com,present,~all,1,missing,false
+variant.com,Variant,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+cheers.tech,Cheers,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+mem0.ai,Mem0,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+distr.sh,Glasskube,1-10,Microsoft 365,distr-sh.mail.protection.outlook.com,present,-all,3,none,false
+saphira.ai,Saphira AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+synnaxlabs.com,Synnax,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+comfydeploy.com,Comfy Deploy,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+prohost.ai,ProhostAI,1-10,Google Workspace,smtp.google.com,present,-all,1,reject,false
+hamming.ai,Hamming AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+getcallback.ai,Callback,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+hexclave.com,Hexclave,1-10,Cloudflare Email Routing,route1.mx.cloudflare.net,present,~all,1,reject,false
+videogen.io,VideoGen,1-10,Google Workspace,smtp.google.com,present,-all,2,none,true
+phonely.ai,Phonely,1-10,Google Workspace,aspmx.l.google.com,present,-all,5,reject,false
+party.build,Party,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+firstwork.com,FirstWork,1-10,Google Workspace,aspmx.l.google.com,present,~all,4,none,false
+ideate.xyz,ideate.xyz,1-10,Google Workspace,smtp.google.com,present,?all,3,missing,false
+saffron.sh,Saffron,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+decisional.com,Decisional AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+leeroo.com,Leeroo,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+retrofix.ai,RetroFix,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+getunbound.ai,Unbound,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+hyrex.io,Hyrex,1-10,Google Workspace,smtp.google.com,present,~all,3,none,false
+cloudglue.dev,Cloudglue,1-10,Google Workspace,smtp.google.com,missing,missing,0,none,false
+proxis.ai,Proxis,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+scape.app,Scape,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+deepsim.io,"DeepSim, Inc.",1-10,Microsoft 365,deepsim-io.mail.protection.outlook.com,present,-all,1,reject,false
+useoffstream.com,Offstream,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+useelevate.dev,Elevate,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+luciblefi.com,Lucible,1-10,Google Workspace,smtp.google.com,present,~all,1,missing,false
+runlocal.ai,RunLocal AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+codeviz.ai,CodeViz,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+minusx.ai,MinusX,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+kenley.ai,Kenley,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+withgauge.com,Gauge,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,quarantine,false
+dench.com,Dench.com,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+stormy.ai,Stormy,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+ledgerup.ai,LedgerUp,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+himodus.com,Modus,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+lighthouz.ai,Lighthouz AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+thesynthesis.company,The Synthesis Company,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+substrate.cc,Substrate,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,quarantine,false
+fazeshift.com,Fazeshift,1-10,Google Workspace,smtp.google.com,present,~all,2,quarantine,false
+benchify.com,Benchify,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,reject,false
+cmux.com,cmux,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+getpanora.com,Panora,1-10,Google Workspace,smtp.google.com,present,~all,1,reject,false
+alunadata.com,Aluna,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,missing,false
+overstandlabs.com,Overstand Labs,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+expand.ai,expand.ai,1-10,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+zoaresearch.com,Zoa Research,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+reactwise.com,ReactWise,1-10,Google Workspace,aspmx.l.google.com,present,-all,2,reject,false
+vibe.codes,Vibe,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+magicode.ai,MagiCode,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+hestus.co,"Hestus, Inc.",1-10,Google Workspace,aspmx.l.google.com,present,~all,3,none,false
+anara.com,Anara,1-10,Google Workspace,smtp.google.com,present,~all,2,none,false
+redouble.ai,Redouble AI,1-10,Google Workspace,alt1.aspmx.l.google.com,present,-all,1,reject,false
+dimely.com,Dimely,1-10,Google Workspace,smtp.google.com,present,-all,4,reject,false
+sharpe.sh,Sharpe,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,missing,false
+titanio.ai,Titanio,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+winfunc.com,winfunc,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,quarantine,false
+opslane.com,Opslane,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+paxai.com,Pax,1-10,Google Workspace,smtp.google.com,present,-all,2,quarantine,false
+withdavid.ai,David AI,1-10,Google Workspace,smtp.google.com,present,~all,2,none,false
+trykura.com,Kura AI,1-10,Google Workspace,smtp.google.com,present,~all,1,missing,false
+thundercompute.com,Thunder Compute,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+pinnacle.sh,Pinnacle,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+parley.so,Parley,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+praxos.ai,Praxos,1-10,Microsoft 365,praxos-ai.mail.protection.outlook.com,present,-all,1,none,false
+theforecastingcompany.com,The Forecasting Company,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+presti.ai,Presti AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+cerulion.com,Cerulion,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,true
+laminar.sh,Laminar,1-10,Other / Custom SMTP,eforward1.registrar-servers.com,present,~all,3,quarantine,false
+refactor.co,Refactor,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+youshift.com,YouShift,1-10,Google Workspace,smtp.google.com,present,~all,1,missing,false
+sonatoria.com,Sonatoria,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,missing,false
+useodo.com,Odo,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+haystack.sh,Haystack,1-10,Google Workspace,smtp.google.com,present,-all,1,quarantine,false
+tryandai.com,&AI,1-10,Google Workspace,smtp.google.com,present,-all,2,quarantine,false
+tryhelium.com,Helium,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+heroui.com,HeroUI,1-10,Google Workspace,smtp.google.com,missing,missing,0,none,false
+rescript.ai,Rescript,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+itshandled.ai,Handled,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+dataleap.ai,Dataleap,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+bluedoor.sh,Bluedoor,1-10,Google Workspace,smtp.google.com,present,~all,2,quarantine,false
+zeropath.com,ZeroPath,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,none,false
+polymet.ai,Polymet,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+omnidock.com,omnidock,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+drafttherecord.com,Draft The Record,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+typa.ai,Typa,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+getquetzal.com,Quetzal,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,none,false
+rastro.ai,Rastro,1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+voker.ai,Voker,1-10,Google Workspace,smtp.google.com,missing,missing,0,none,false
+therentflow.com,RentFlow,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+serveaiglobal.com,Serve AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,quarantine,false
+saldor.com,Saldor,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+diode.computer,"Diode Computers, Inc.",1-10,Google Workspace,smtp.google.com,present,~all,1,none,false
+pipeshift.com,Pipeshift,1-10,Google Workspace,aspmx.l.google.com,present,-all,1,reject,false
+ficra.ai,Ficra,1-10,Google Workspace,aspmx.l.google.com,duplicate_error,~all,1,none,false
+useglass.ai,Void,1-10,Google Workspace,smtp.google.com,present,~all,1,missing,false
+formulainsight.io,Formula Insight,1-10,Microsoft 365,formulainsight-io.mail.protection.outlook.com,present,-all,1,quarantine,false
+usemica.com,Mica AI,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,none,false
+villagelabs.app,Village Labs,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,missing,false
+patched.codes,Patched,1-10,Google Workspace,smtp.google.com,present,~all,1,quarantine,false
+orgorg.com,OrgOrg,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
+affil.ai,Affil.ai,1-10,Google Workspace,aspmx.l.google.com,present,~all,1,quarantine,false
+freestyle.sh,Freestyle,1-10,Google Workspace,aspmx.l.google.com,present,~all,2,reject,false
